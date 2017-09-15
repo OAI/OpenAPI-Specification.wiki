@@ -1,1 +1,1 @@
-See https://github.com/OAI/OpenAPI-Specification/blob/master/README.md
+See the [Readme](https://github.com/OAI/OpenAPI-Specification/blob/master/README.md) in the specification repo.
