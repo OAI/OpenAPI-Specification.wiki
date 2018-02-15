@@ -1,3 +1,3 @@
 ## Navigation
 - [[Home]]
-- [TSC Maintainers](https://github.com/orgs/OAI/teams/tsc/members)
+- [OAS Maintainers](https://github.com/orgs/OAI/teams/tsc/members)
