@@ -13,11 +13,11 @@ A regular meeting of the Technical Steering Committee (the “TSC”) of the Ope
 | Ron Ratovsky | |
 | Jeremy Whitlock | |
 
-*  Additional attendees: John Boswell (?), **Ted Epstein** (Reprezen), **Antonio Garrote** (Mulesoft), **Mike Kistler** (IBM), **Emmanuel Paraskakis** (Oracle), **Johnathan Stoikovitch** (Mulesoft) and Jeff ErnstFriedman (Linux Foundation)
+*  Additional attendees: John Boswell (?), **Ted Epstein** (Reprezen), **Antonio Garrote** (Mulesoft), **Mike Kistler** (IBM), **Emmanuel Paraskakis** (Oracle), **Jonathan Stoikovitch** (Mulesoft) and Jeff ErnstFriedman (Linux Foundation)
 Note: _- Bold signifies employee of OAI member company at the time of the meeting_
 
 Having quorum, Ron Ratvosky called the meeting to order at 9:05 am. The body had previously taken a hiatus during the month of August.
 
-Consideration moved to GitHub Issue: [#1442](https://github.com/OAI/OpenAPI-Specification/issues/1442) and the 'overlay' feature proposal to be included in 3.0.2.
+Consideration moved to GitHub Issue: [#1442](https://github.com/OAI/OpenAPI-Specification/issues/1442) and the 'overlay' feature proposal to be included in a future release of the OpenAPI Spec.
 
 
