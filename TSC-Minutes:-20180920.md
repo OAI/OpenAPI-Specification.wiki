@@ -18,3 +18,8 @@ Note: _- Bold signifies employee of OAI member company at the time of the meetin
 
 Having quorum, Darrel Miller called the meeting to order at 9:05 am. 
 The body to continue to consider GitHub Issue: [#1442](https://github.com/OAI/OpenAPI-Specification/issues/1442) and the 'overlay' feature proposal to be included in a future release of the OpenAPI Spec.
+
+
+At 10am the body tabled the issue for briefly as Darrel Miller needed to step away. Miller raised the issue that with many members attending various conferences, it was suggested to cancel the next meeting, and without objection, the motion was approved. 
+
+The body then moved to open the floor for new participants to introduce themselves and allowed the conversation to continue on #1442. 
