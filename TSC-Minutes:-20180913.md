@@ -20,6 +20,5 @@ Having quorum, Ron Ratvosky called the meeting to order at 9:05 am. The body had
 
 Consideration moved to GitHub Issue: [#1442](https://github.com/OAI/OpenAPI-Specification/issues/1442) and the 'overlay' feature proposal to be included in a future release of the OpenAPI Spec.
 
-At 10am the body tabled the issue for today and moved to open the floor for new participants to introduce themselves. 
 
 
