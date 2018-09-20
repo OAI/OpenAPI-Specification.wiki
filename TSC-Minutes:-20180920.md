@@ -13,7 +13,7 @@ A regular meeting of the Technical Steering Committee (the “TSC”) of the Ope
 | Mike Ralphson |  |
 | Uri Sarid |  |
 
-*  Additional attendees: Henry Andrews (JSON), John Boswell (?), **Ted Epstein** (Reprezen), **Antonio Garrote** (Mulesoft), Chuck Heazel (WiSC Enterprises), Matt Jones (American Express),   **Mike Kistler** (IBM), **Isabelle Mauny** (42Crunch), **Emmanuel Paraskakis** (Oracle), Justin Radcliffe (GM) **Jonathan Stoikovitch** (Mulesoft) and Jeff ErnstFriedman (Linux Foundation)
+*  Additional attendees: Henry Andrews (JSON), **John Boswell (Google)**, **Ted Epstein** (Reprezen), **Antonio Garrote** (Mulesoft), Chuck Heazel (WiSC Enterprises), Matt Jones (American Express),   **Mike Kistler** (IBM), **Isabelle Mauny** (42Crunch), **Emmanuel Paraskakis** (Oracle), Justin Radcliffe (GM) **Jonathan Stoikovitch** (Mulesoft) and Jeff ErnstFriedman (Linux Foundation)
 Note: _- Bold signifies employee of OAI member company at the time of the meeting_
 
 Having quorum, Darrel Miller called the meeting to order at 9:05 am. 
