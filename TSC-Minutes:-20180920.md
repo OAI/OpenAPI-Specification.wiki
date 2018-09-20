@@ -22,4 +22,6 @@ The body to continue to consider GitHub Issue: [#1442](https://github.com/OAI/Op
 
 At 10am the body tabled the issue for briefly as Darrel Miller needed to step away. Miller raised the issue that with many members attending various conferences, it was suggested to cancel the next meeting, and without objection, the motion was approved. 
 
-The body then moved to open the floor for new participants to introduce themselves and allowed the conversation to continue on #1442. 
+The body then moved to open the floor for new participants to introduce themselves and allowed the conversation to continue on #1442. The body moved to create an action item for the next meeting to address the specific usecases for the overlays feature. Darrel Miller outlined a number of options on #1442 [in a comment](https://github.com/OAI/OpenAPI-Specification/issues/1442#issuecomment-423221341)
+
+The body moved to adjourn at 10:15pm and will take up this issue again at the next meeting.
