@@ -13,6 +13,6 @@ A regular meeting of the Technical Steering Committee (the “TSC”) of the Ope
 | Ron Ratovsky | Darrel Miller |
 
 
-*  Additional attendees: Henry Andrews (JSON), **John Boswell** (Google), **Mike Kistler** (IBM), **Ted Epstein** (RepreZen), **Pedro Molina** (ISA), Li Ruifeng (American Express), **Jonathan Stoikovitch** (Mulesoft) and Jeff ErnstFriedman (Linux Foundation)
+*  Additional attendees: Henry Andrews (JSON), **John Boswell** (Google), **Mike Kistler** (IBM), **Ted Epstein** (RepreZen), **Pedro Molina** (ISA), _Li Ruifeng_ (American Express), **Jonathan Stoikovitch** (Mulesoft) and Jeff ErnstFriedman (Linux Foundation)
 Note: _- Bold signifies employee of OAI member company at the time of the meeting_
 
