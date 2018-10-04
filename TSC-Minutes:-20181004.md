@@ -2,9 +2,9 @@ OpenAPI Initiative
 
 MINUTES OF THE REGULAR MEETING OF THE TECHNICAL STEERING COMMITTEE
 
-20 September 2018
+04 October 2018
 
-A regular meeting of the Technical Steering Committee (the “TSC”) of the OpenAPI Initiative (“OAI”) was held on 20 September 2018 at 9:00 a.m. PT via conference call.
+A regular meeting of the Technical Steering Committee (the “TSC”) of the OpenAPI Initiative (“OAI”) was held on 04 October 2018 at 9:05 a.m. PT via conference call.
 
 | Present | Not Present |
 | --- | --- |
